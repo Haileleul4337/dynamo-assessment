@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784145921.6968846,
+            "stop": 1784145921.7067065
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_format",
+                "status": "passed",
+                "duration": 0.00030766699999951186,
+                "start": 1784145921.7026932,
+                "stop": 1784145921.7031136,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "passed",
+                "duration": 0.0002507500000001883,
+                "start": 1784145921.7031758,
+                "stop": 1784145921.7034934,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00027070800000039696,
+                "start": 1784145921.7035413,
+                "stop": 1784145921.7062843,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_unique_ips():\n        \"\"\"Verifies success criterion 3: unique_ips counts distinct client IPs.\"\"\"\n        report = load_report()\n>       assert report[\"unique_ips\"] == 3\nE       assert 999 == 3\n\n/tests/test_outputs.py:35: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00020670799999988887,
+                "start": 1784145921.7063487,
+                "stop": 1784145921.7066152,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

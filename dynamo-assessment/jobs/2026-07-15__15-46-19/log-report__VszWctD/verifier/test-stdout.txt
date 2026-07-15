@@ -1,0 +1,87 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py FFFF                                            [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_report_format ______________________________
+
+    def test_report_format():
+        """Verifies success criterion 1: valid JSON with exactly the required keys."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:9: AssertionError
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        """Verifies success criterion 2: total_requests counts all nonempty entries."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:9: AssertionError
+_______________________________ test_unique_ips ________________________________
+
+    def test_unique_ips():
+        """Verifies success criterion 3: unique_ips counts distinct client IPs."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:34: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:9: AssertionError
+________________________________ test_top_path _________________________________
+
+    def test_top_path():
+        """Verifies success criterion 4: top_path is the most frequent request path."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:40: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:9: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_report_format - AssertionError: /app/re...
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: /app/r...
+FAILED ../tests/test_outputs.py::test_unique_ips - AssertionError: /app/repor...
+FAILED ../tests/test_outputs.py::test_top_path - AssertionError: /app/report....
+============================== 4 failed in 0.01s ===============================
